@@ -14,5 +14,3 @@ Open when locating VISA resource attributes methods, values or declarations.
 - [TCPIP attributes](../tcpip-attributes/tcpip-attributes-implementation-index.md) - Open when checking TCPIP attributes.
 - [USB attributes](../usb-attributes/usb-attributes-implementation-index.md) - Open when checking USB attributes.
 - [PXI attributes](../pxi-attributes/pxi-attributes-implementation-index.md) - Open when checking PXI attributes.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

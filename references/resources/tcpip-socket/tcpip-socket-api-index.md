@@ -64,5 +64,3 @@ Open when locating pyvisa.resources.TCPIPSocket methods, values or declarations.
 - [pyvisa.resources.TCPIPSocket.write_binary_values](tcpip-socket-write-binary-values.md) - Open when checking pyvisa.resources.TCPIPSocket.write_binary_values.
 - [pyvisa.resources.TCPIPSocket.write_raw](tcpip-socket-write-raw.md) - Open when checking pyvisa.resources.TCPIPSocket.write_raw.
 - [pyvisa.resources.TCPIPSocket.write_termination](tcpip-socket-write-termination.md) - Open when checking pyvisa.resources.TCPIPSocket.write_termination.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -44,5 +44,3 @@ Open when locating pyvisa.resources.PXIMemory methods, values or declarations.
 - [pyvisa.resources.PXIMemory.wait_on_event](pxi-memory-wait-on-event.md) - Open when checking pyvisa.resources.PXIMemory.wait_on_event.
 - [pyvisa.resources.PXIMemory.wrap_handler](pxi-memory-wrap-handler.md) - Open when checking pyvisa.resources.PXIMemory.wrap_handler.
 - [pyvisa.resources.PXIMemory.write_memory](pxi-memory-write-memory.md) - Open when checking pyvisa.resources.PXIMemory.write_memory.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

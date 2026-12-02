@@ -17,5 +17,3 @@ Open when checking VISA message reads, writes, buffering and return contracts.
 - [pyvisa.highlevel.VisaLibraryBase.write_asynchronously](visa-library-base-write-asynchronously.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.write_asynchronously.
 - [pyvisa.highlevel.VisaLibraryBase.write_from_file](visa-library-base-write-from-file.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.write_from_file.
 - [pyvisa.highlevel.VisaLibraryBase.write_memory](../memory-and-registers/visa-library-base-write-memory.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.write_memory.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

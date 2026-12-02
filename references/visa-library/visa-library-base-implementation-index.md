@@ -7,5 +7,3 @@ Open when locating pyvisa.highlevel.VisaLibraryBase methods, values or declarati
 - [Events, triggers and bus control - implementation excerpts](events-and-bus-control/events-triggers-and-bus-control-implementation-index.md) - Open when inspecting event registration, handler cleanup, trigger and GPIB control implementation excerpts.
 - [Message and buffer I/O - implementation excerpts](message-io/message-and-buffer-i-o-implementation-index.md) - Open when inspecting PyVISA message and buffer I/O implementation excerpts.
 - [Sessions, resources and locking - implementation excerpts](sessions-and-configuration/sessions-resources-and-locking-implementation-index.md) - Open when inspecting PyVISA session, resource discovery and locking implementation excerpts.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

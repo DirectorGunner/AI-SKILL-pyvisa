@@ -20,5 +20,3 @@ Open when inspecting event registration, handler cleanup, trigger and GPIB contr
 - [pyvisa.highlevel.VisaLibraryBase.install_handler](visa-library-base-install-handler-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.install_handler.
 - [pyvisa.highlevel.VisaLibraryBase.uninstall_handler](visa-library-base-uninstall-handler-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.uninstall_handler.
 - [pyvisa.highlevel.VisaLibraryBase.wait_on_event](visa-library-base-wait-on-event-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.wait_on_event.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

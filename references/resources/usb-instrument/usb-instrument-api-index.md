@@ -75,5 +75,3 @@ Open when locating pyvisa.resources.USBInstrument methods, values or declaration
 - [pyvisa.resources.USBInstrument.write_binary_values](usb-instrument-write-binary-values.md) - Open when checking pyvisa.resources.USBInstrument.write_binary_values.
 - [pyvisa.resources.USBInstrument.write_raw](usb-instrument-write-raw.md) - Open when checking pyvisa.resources.USBInstrument.write_raw.
 - [pyvisa.resources.USBInstrument.write_termination](usb-instrument-write-termination.md) - Open when checking pyvisa.resources.USBInstrument.write_termination.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

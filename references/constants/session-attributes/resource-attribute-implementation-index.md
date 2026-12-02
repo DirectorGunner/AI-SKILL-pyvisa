@@ -13,5 +13,3 @@ Open when locating pyvisa.constants.ResourceAttribute methods, values or declara
 - [VXI attributes](../vxi-attributes/vxi-attributes-implementation-index.md) - Open when checking VXI attributes.
 - [Memory attributes](../memory-attributes/memory-attributes-implementation-index.md) - Open when checking Memory attributes.
 - [PXI attributes](../pxi-attributes/pxi-attributes-implementation-index.md) - Open when checking PXI attributes.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

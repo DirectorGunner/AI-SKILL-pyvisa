@@ -38,5 +38,3 @@ Open when locating PXI attributes Python enumeration members methods, values or 
 - [pyvisa.constants.ResourceAttribute.pxi_memory_size_bar3](resource-attribute-pxi-memory-size-bar3-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.pxi_memory_size_bar3.
 - [pyvisa.constants.ResourceAttribute.pxi_memory_size_bar4](resource-attribute-pxi-memory-size-bar4-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.pxi_memory_size_bar4.
 - [pyvisa.constants.ResourceAttribute.pxi_memory_size_bar5](resource-attribute-pxi-memory-size-bar5-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.pxi_memory_size_bar5.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

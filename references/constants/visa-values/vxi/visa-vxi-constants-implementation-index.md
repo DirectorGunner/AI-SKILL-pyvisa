@@ -14,5 +14,3 @@ Open when locating VISA VXI constants methods, values or declarations.
 - [pyvisa.constants.VI_VXI_CLASS_MESSAGE](vi-vxi-class-message-implementation.md) - Open when checking pyvisa.constants.VI_VXI_CLASS_MESSAGE.
 - [pyvisa.constants.VI_VXI_CLASS_REGISTER](vi-vxi-class-register-implementation.md) - Open when checking pyvisa.constants.VI_VXI_CLASS_REGISTER.
 - [pyvisa.constants.VI_VXI_CLASS_OTHER](vi-vxi-class-other-implementation.md) - Open when checking pyvisa.constants.VI_VXI_CLASS_OTHER.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

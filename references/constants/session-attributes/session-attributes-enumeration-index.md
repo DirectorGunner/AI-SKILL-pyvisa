@@ -46,5 +46,3 @@ Open when locating Session, interface and transfer attributes Python enumeration
 - [pyvisa.constants.ResourceAttribute.source_access_private](../memory-attributes/resource-attribute-source-access-private-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.source_access_private.
 - [pyvisa.constants.ResourceAttribute.source_byte_order](../memory-attributes/resource-attribute-source-byte-order-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.source_byte_order.
 - [pyvisa.constants.ResourceAttribute.interface_parent_number](resource-attribute-interface-parent-number-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.interface_parent_number.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

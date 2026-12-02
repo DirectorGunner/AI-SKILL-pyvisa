@@ -17,5 +17,3 @@ Open when inspecting PyVISA message and buffer I/O implementation excerpts.
 - [pyvisa.highlevel.VisaLibraryBase.write](visa-library-base-write-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.write.
 - [pyvisa.highlevel.VisaLibraryBase.write_asynchronously](visa-library-base-write-asynchronously-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.write_asynchronously.
 - [pyvisa.highlevel.VisaLibraryBase.write_from_file](visa-library-base-write-from-file-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.write_from_file.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

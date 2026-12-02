@@ -11,5 +11,3 @@ Open when locating VISA INTF constants methods, values or declarations.
 - [pyvisa.constants.VI_INTF_USB](../usb/vi-intf-usb-implementation.md) - Open when checking pyvisa.constants.VI_INTF_USB.
 - [pyvisa.constants.VI_INTF_RIO](../buffers-and-io/vi-intf-rio-implementation.md) - Open when checking pyvisa.constants.VI_INTF_RIO.
 - [pyvisa.constants.VI_INTF_FIREWIRE](vi-intf-firewire-implementation.md) - Open when checking pyvisa.constants.VI_INTF_FIREWIRE.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

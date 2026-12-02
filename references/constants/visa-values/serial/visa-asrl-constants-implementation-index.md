@@ -29,5 +29,3 @@ Open when locating VISA ASRL constants methods, values or declarations.
 - [pyvisa.constants.VI_ASRL_OUT_BUF](vi-asrl-out-buf-implementation.md) - Open when checking pyvisa.constants.VI_ASRL_OUT_BUF.
 - [pyvisa.constants.VI_ASRL_IN_BUF_DISCARD](vi-asrl-in-buf-discard-implementation.md) - Open when checking pyvisa.constants.VI_ASRL_IN_BUF_DISCARD.
 - [pyvisa.constants.VI_ASRL_OUT_BUF_DISCARD](vi-asrl-out-buf-discard-implementation.md) - Open when checking pyvisa.constants.VI_ASRL_OUT_BUF_DISCARD.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

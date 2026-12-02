@@ -48,5 +48,3 @@ Open when locating pyvisa.resources.PXIInstrument methods, values or declaration
 - [pyvisa.resources.PXIInstrument.wait_on_event](pxi-instrument-wait-on-event.md) - Open when checking pyvisa.resources.PXIInstrument.wait_on_event.
 - [pyvisa.resources.PXIInstrument.wrap_handler](pxi-instrument-wrap-handler.md) - Open when checking pyvisa.resources.PXIInstrument.wrap_handler.
 - [pyvisa.resources.PXIInstrument.write_memory](pxi-instrument-write-memory.md) - Open when checking pyvisa.resources.PXIInstrument.write_memory.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

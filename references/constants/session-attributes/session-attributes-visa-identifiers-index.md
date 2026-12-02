@@ -57,5 +57,3 @@ Open when locating Session, interface and transfer attributes VISA numeric ident
 - [pyvisa.constants.VI_ATTR_RECV_INTR_LEVEL](vi-attr-recv-intr-level-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_RECV_INTR_LEVEL.
 - [pyvisa.constants.VI_ATTR_OPER_NAME](vi-attr-oper-name-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_OPER_NAME.
 - [pyvisa.constants.VI_ATTR_RECV_TCPIP_ADDR](../tcpip-attributes/vi-attr-recv-tcpip-addr-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_RECV_TCPIP_ADDR.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

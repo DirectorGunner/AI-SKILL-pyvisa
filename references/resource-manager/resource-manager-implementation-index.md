@@ -5,8 +5,8 @@ Open when locating pyvisa.highlevel.ResourceManager methods, values or declarati
 - [pyvisa.highlevel.ResourceManager](resource-manager-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.
 - [pyvisa.highlevel.ResourceManager.register_resource_class](resource-manager-register-resource-class-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.register_resource_class.
 - [pyvisa.highlevel.ResourceManager.__new__](resource-manager-new-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.__new__.
-- [pyvisa.highlevel.ResourceManager.session](resource-manager-session-getter-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.session.
-- [pyvisa.highlevel.ResourceManager.session](resource-manager-session-setter-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.session.
+- [pyvisa.highlevel.ResourceManager.session getter](resource-manager-session-getter-implementation.md) - Open when checking how reading ResourceManager.session returns the handle or raises InvalidSession once closed.
+- [pyvisa.highlevel.ResourceManager.session setter](resource-manager-session-setter-implementation.md) - Open when checking how assigning ResourceManager.session stores the handle.
 - [pyvisa.highlevel.ResourceManager.__str__](resource-manager-str-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.__str__.
 - [pyvisa.highlevel.ResourceManager.__repr__](resource-manager-repr-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.__repr__.
 - [pyvisa.highlevel.ResourceManager.__del__](resource-manager-del-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.__del__.
@@ -19,5 +19,3 @@ Open when locating pyvisa.highlevel.ResourceManager methods, values or declarati
 - [pyvisa.highlevel.ResourceManager.resource_info](resource-manager-resource-info-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.resource_info.
 - [pyvisa.highlevel.ResourceManager.open_bare_resource](resource-manager-open-bare-resource-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.open_bare_resource.
 - [pyvisa.highlevel.ResourceManager.open_resource](resource-manager-open-resource-implementation.md) - Open when checking pyvisa.highlevel.ResourceManager.open_resource.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -37,5 +37,3 @@ Open when locating pyvisa.resources.Resource methods, values or declarations.
 - [pyvisa.resources.Resource.visalib](resource-visalib.md) - Open when checking pyvisa.resources.Resource.visalib.
 - [pyvisa.resources.Resource.wait_on_event](resource-wait-on-event.md) - Open when checking pyvisa.resources.Resource.wait_on_event.
 - [pyvisa.resources.Resource.wrap_handler](resource-wrap-handler.md) - Open when checking pyvisa.resources.Resource.wrap_handler.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

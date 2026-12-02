@@ -34,5 +34,3 @@ Choose the task and its related reference below.
 - [pyvisa.highlevel.VisaLibraryBase.gpib_control_ren](visa-library-base-gpib-control-ren.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.gpib_control_ren.
 - [pyvisa.highlevel.VisaLibraryBase.gpib_command](visa-library-base-gpib-command.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.gpib_command.
 - [pyvisa.highlevel.VisaLibraryBase.gpib_pass_control](visa-library-base-gpib-pass-control.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.gpib_pass_control.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

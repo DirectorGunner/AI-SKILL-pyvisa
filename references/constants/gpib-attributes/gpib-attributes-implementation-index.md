@@ -27,5 +27,3 @@ Open when locating GPIB attributes methods, values or declarations.
 - [pyvisa.constants.ResourceAttribute.gpib_unadress_enable](resource-attribute-gpib-unadress-enable-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.gpib_unadress_enable.
 - [pyvisa.constants.ResourceAttribute.gpib_readdress_enabled](resource-attribute-gpib-readdress-enabled-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.gpib_readdress_enabled.
 - [pyvisa.constants.ResourceAttribute.gpib_hs488_cable_length](resource-attribute-gpib-hs488-cable-length-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.gpib_hs488_cable_length.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -14,5 +14,3 @@ Open when locating Mapped-window attributes methods, values or declarations.
 - [pyvisa.constants.VI_ATTR_WIN_BASE_ADDR](vi-attr-win-base-addr-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_WIN_BASE_ADDR.
 - [pyvisa.constants.VI_ATTR_WIN_SIZE](vi-attr-win-size-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_WIN_SIZE.
 - [pyvisa.constants.VI_ATTR_WIN_ACCESS](vi-attr-win-access-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_WIN_ACCESS.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -8,5 +8,3 @@ Open when locating pyvisa.resources.usb implementation methods, values or declar
 - [pyvisa.resources.usb.USBInstrument.control_in](../usb-instrument/usb-instrument-control-in-implementation.md) - Open when checking pyvisa.resources.usb.USBInstrument.control_in.
 - [pyvisa.resources.usb.USBInstrument.control_out](../usb-instrument/usb-instrument-control-out-implementation.md) - Open when checking pyvisa.resources.usb.USBInstrument.control_out.
 - [pyvisa.resources.usb.USBRaw](../usb-raw/usb-raw-implementation.md) - Open when checking pyvisa.resources.usb.USBRaw.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

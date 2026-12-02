@@ -14,5 +14,3 @@ Open when inspecting the StatusCode enum declarations, aliases and source commen
 - [pyvisa.constants.StatusCode.error_file_access](errors/status-code-error-file-access-implementation.md) - Open when checking pyvisa.constants.StatusCode.error_file_access.
 - [pyvisa.constants.StatusCode.error_file_i_o](errors/status-code-error-file-i-o-implementation.md) - Open when checking pyvisa.constants.StatusCode.error_file_i_o.
 - [pyvisa.constants.StatusCode.error_handler_not_installed](errors/status-code-error-handler-not-installed-implementation.md) - Open when checking pyvisa.constants.StatusCode.error_handler_not_installed.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

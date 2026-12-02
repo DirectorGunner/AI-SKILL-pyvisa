@@ -46,5 +46,3 @@ Open when locating VISA TRIG constants methods, values or declarations.
 - [pyvisa.constants.VI_TRIG_PROT_SYNC](vi-trig-prot-sync-implementation.md) - Open when checking pyvisa.constants.VI_TRIG_PROT_SYNC.
 - [pyvisa.constants.VI_TRIG_PROT_RESERVE](vi-trig-prot-reserve-implementation.md) - Open when checking pyvisa.constants.VI_TRIG_PROT_RESERVE.
 - [pyvisa.constants.VI_TRIG_PROT_UNRESERVE](vi-trig-prot-unreserve-implementation.md) - Open when checking pyvisa.constants.VI_TRIG_PROT_UNRESERVE.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

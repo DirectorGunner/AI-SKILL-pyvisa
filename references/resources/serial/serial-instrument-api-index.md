@@ -79,5 +79,3 @@ Open when locating pyvisa.resources.SerialInstrument methods, values or declarat
 - [pyvisa.resources.SerialInstrument.write_termination](serial-instrument-write-termination.md) - Open when checking pyvisa.resources.SerialInstrument.write_termination.
 - [pyvisa.resources.SerialInstrument.xoff_char](serial-instrument-xoff-char.md) - Open when checking pyvisa.resources.SerialInstrument.xoff_char.
 - [pyvisa.resources.SerialInstrument.xon_char](serial-instrument-xon-char.md) - Open when checking pyvisa.resources.SerialInstrument.xon_char.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

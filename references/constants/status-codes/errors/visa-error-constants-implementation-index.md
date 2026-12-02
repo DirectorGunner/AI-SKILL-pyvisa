@@ -82,5 +82,3 @@ Open when locating VISA error constants methods, values or declarations.
 - [pyvisa.constants.VI_ERROR_CONN_LOST](vi-error-conn-lost-implementation.md) - Open when checking pyvisa.constants.VI_ERROR_CONN_LOST.
 - [pyvisa.constants.VI_ERROR_MACHINE_NAVAIL](vi-error-machine-navail-implementation.md) - Open when checking pyvisa.constants.VI_ERROR_MACHINE_NAVAIL.
 - [pyvisa.constants.VI_ERROR_NPERMISSION](vi-error-npermission-implementation.md) - Open when checking pyvisa.constants.VI_ERROR_NPERMISSION.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

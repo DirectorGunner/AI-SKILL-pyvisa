@@ -8,12 +8,12 @@ Open when locating pyvisa.resources.messagebased implementation methods, values 
 - [pyvisa.resources.messagebased.ControlRenMixin](control-ren-mixin-implementation.md) - Open when checking pyvisa.resources.messagebased.ControlRenMixin.
 - [pyvisa.resources.messagebased.ControlRenMixin.control_ren](control-ren-mixin-control-ren-implementation.md) - Open when checking pyvisa.resources.messagebased.ControlRenMixin.control_ren.
 - [pyvisa.resources.messagebased.MessageBasedResource](message-based-resource-implementation.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.
-- [pyvisa.resources.messagebased.MessageBasedResource.encoding](message-based-resource-encoding-getter-implementation.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.encoding.
-- [pyvisa.resources.messagebased.MessageBasedResource.encoding](message-based-resource-encoding-setter-implementation.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.encoding.
-- [pyvisa.resources.messagebased.MessageBasedResource.read_termination](message-based-resource-read-termination-getter-implementation.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.read_termination.
-- [pyvisa.resources.messagebased.MessageBasedResource.read_termination](message-based-resource-read-termination-setter-implementation.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.read_termination.
-- [pyvisa.resources.messagebased.MessageBasedResource.write_termination](write-termination-getter-implementation.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.write_termination.
-- [pyvisa.resources.messagebased.MessageBasedResource.write_termination](message-write-termination-and-io-attributes.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.write_termination.
+- [pyvisa.resources.messagebased.MessageBasedResource.encoding getter](message-based-resource-encoding-getter-implementation.md) - Open when checking how reading MessageBasedResource.encoding returns the current text encoding.
+- [pyvisa.resources.messagebased.MessageBasedResource.encoding setter](message-based-resource-encoding-setter-implementation.md) - Open when checking how assigning MessageBasedResource.encoding test-encodes a sample string before storing the encoding.
+- [pyvisa.resources.messagebased.MessageBasedResource.read_termination getter](message-based-resource-read-termination-getter-implementation.md) - Open when checking how reading MessageBasedResource.read_termination returns the current read termination.
+- [pyvisa.resources.messagebased.MessageBasedResource.read_termination setter](message-based-resource-read-termination-setter-implementation.md) - Open when checking how assigning MessageBasedResource.read_termination sets the VISA termchar attributes and rejects an ambiguous ending.
+- [pyvisa.resources.messagebased.MessageBasedResource.write_termination getter](write-termination-getter-implementation.md) - Open when checking how reading MessageBasedResource.write_termination returns the current write termination.
+- [MessageBasedResource.write_termination setter and I/O attributes](message-write-termination-and-io-attributes.md) - Open when checking the write_termination setter and the send_end, io_protocol and allow_dma attributes.
 - [pyvisa.resources.messagebased.MessageBasedResource.write_raw](message-based-resource-write-raw-implementation.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.write_raw.
 - [pyvisa.resources.messagebased.MessageBasedResource.write](message-based-resource-write-implementation.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.write.
 - [pyvisa.resources.messagebased.MessageBasedResource.write_ascii_values](message-based-resource-write-ascii-values-implementation.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.write_ascii_values.
@@ -33,5 +33,3 @@ Open when locating pyvisa.resources.messagebased implementation methods, values 
 - [pyvisa.resources.messagebased.MessageBasedResource.flush](message-buffer-flush-and-rsnrp-registration.md) - Open when checking pyvisa.resources.messagebased.MessageBasedResource.flush.
 - [MessageBasedResource.read_binary_values signature, parameters and result contract](message-based-resource-binary-read-contract.md) - Open when checking MessageBasedResource.read_binary_values signature, parameters and result contract.
 - [MessageBasedResource.read_binary_values implementation: headers, lengths, termination and conversion errors](message-based-resource-binary-read-implementation.md) - Open when checking MessageBasedResource.read_binary_values implementation: headers, lengths, termination and conversion errors.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

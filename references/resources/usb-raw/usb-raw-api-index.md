@@ -71,5 +71,3 @@ Open when locating pyvisa.resources.USBRaw methods, values or declarations.
 - [pyvisa.resources.USBRaw.write_binary_values](usb-raw-write-binary-values.md) - Open when checking pyvisa.resources.USBRaw.write_binary_values.
 - [pyvisa.resources.USBRaw.write_raw](usb-raw-write-raw.md) - Open when checking pyvisa.resources.USBRaw.write_raw.
 - [pyvisa.resources.USBRaw.write_termination](usb-raw-write-termination.md) - Open when checking pyvisa.resources.USBRaw.write_termination.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

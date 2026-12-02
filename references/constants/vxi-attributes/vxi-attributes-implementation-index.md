@@ -18,5 +18,3 @@ Open when locating VXI attributes methods, values or declarations.
 - [pyvisa.constants.VI_ATTR_VXI_TRIG_SUPPORT](vi-attr-vxi-trig-support-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_VXI_TRIG_SUPPORT.
 - [pyvisa.constants.VI_ATTR_VXI_TRIG_DIR](vi-attr-vxi-trig-dir-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_VXI_TRIG_DIR.
 - [pyvisa.constants.VI_ATTR_VXI_TRIG_LINES_EN](vi-attr-vxi-trig-lines-en-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_VXI_TRIG_LINES_EN.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

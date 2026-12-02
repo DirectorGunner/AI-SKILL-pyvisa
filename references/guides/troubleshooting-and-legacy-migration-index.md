@@ -29,5 +29,3 @@ Open when locating Troubleshooting and legacy migration methods, values or decla
 - [Linux](ni-visa-linux-legacy-support.md) - Open when checking Linux.
 - [Legacy migration: locks, termination and status access](legacy-locks-termination-and-status.md) - Open when checking Legacy migration: locks, termination and status access.
 - [Legacy migration: timeout units, formatting, delays and aliases](legacy-timeouts-formatting-and-aliases.md) - Open when checking Legacy migration: timeout units, formatting, delays and aliases.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -2,7 +2,7 @@
 
 Open when locating ResourceManager and resource information API methods, values or declarations.
 
-- [pyvisa.highlevel.ResourceInfo](resource-info.md) - Open when checking pyvisa.highlevel.ResourceInfo.
+- [pyvisa.highlevel.ResourceInfo](resource-info.md) - Open when checking the pyvisa.highlevel.ResourceInfo named tuple: interface type, board number, resource class, resource name and alias.
 - [pyvisa.highlevel.ResourceManager](resource-manager.md) - Open when checking pyvisa.highlevel.ResourceManager.
 - [pyvisa.highlevel.ResourceManager.close](resource-manager-close.md) - Open when checking pyvisa.highlevel.ResourceManager.close.
 - [pyvisa.highlevel.ResourceManager.last_status](resource-manager-last-status.md) - Open when checking pyvisa.highlevel.ResourceManager.last_status.
@@ -13,6 +13,4 @@ Open when locating ResourceManager and resource information API methods, values 
 - [pyvisa.highlevel.ResourceManager.resource_info](resource-manager-resource-info.md) - Open when checking pyvisa.highlevel.ResourceManager.resource_info.
 - [pyvisa.highlevel.ResourceManager.session](resource-manager-session.md) - Open when checking pyvisa.highlevel.ResourceManager.session.
 
-- [pyvisa.highlevel.ResourceInfo](resource-info-api-index.md) - Open when checking pyvisa.highlevel.ResourceInfo.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.
+- [pyvisa.highlevel.ResourceInfo API index](resource-info-api-index.md) - Open when listing the pyvisa.highlevel.ResourceInfo API pages.

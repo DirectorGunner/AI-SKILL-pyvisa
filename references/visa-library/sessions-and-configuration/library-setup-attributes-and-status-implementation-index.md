@@ -19,5 +19,3 @@ Open when inspecting PyVISA library setup, attribute and status handling impleme
 - [pyvisa.highlevel.VisaLibraryBase.terminate](visa-library-base-terminate-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.terminate.
 - [pyvisa.highlevel.VisaLibraryBase.usb_control_in](../message-io/visa-library-base-usb-control-in-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.usb_control_in.
 - [pyvisa.highlevel.VisaLibraryBase.usb_control_out](../message-io/visa-library-base-usb-control-out-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.usb_control_out.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -9,5 +9,3 @@ Open when locating VISA warning constants methods, values or declarations.
 - [pyvisa.constants.VI_WARN_UNKNOWN_STATUS](vi-warn-unknown-status-implementation.md) - Open when checking pyvisa.constants.VI_WARN_UNKNOWN_STATUS.
 - [pyvisa.constants.VI_WARN_NSUP_BUF](vi-warn-nsup-buf-implementation.md) - Open when checking pyvisa.constants.VI_WARN_NSUP_BUF.
 - [pyvisa.constants.VI_WARN_EXT_FUNC_NIMPL](vi-warn-ext-func-nimpl-implementation.md) - Open when checking pyvisa.constants.VI_WARN_EXT_FUNC_NIMPL.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

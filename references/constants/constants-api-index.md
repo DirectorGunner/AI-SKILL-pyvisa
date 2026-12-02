@@ -11,5 +11,3 @@ Open when locating Constants API methods, values or declarations.
 - [pyvisa.constants.IOProtocol](enumerations/io-protocol-api-index.md) - Open when checking pyvisa.constants.IOProtocol.
 - [pyvisa.constants.LineState](enumerations/line-state-api-index.md) - Open when checking pyvisa.constants.LineState.
 - [pyvisa.constants.StatusCode - API reference](status-codes/status-code-api-index.md) - Open when interpreting VISA status values and their success, warning or error meanings.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

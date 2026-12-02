@@ -14,5 +14,3 @@ Open when locating VISA success constants methods, values or declarations.
 - [pyvisa.constants.VI_SUCCESS_NESTED_SHARED](vi-success-nested-shared-implementation.md) - Open when checking pyvisa.constants.VI_SUCCESS_NESTED_SHARED.
 - [pyvisa.constants.VI_SUCCESS_NESTED_EXCLUSIVE](vi-success-nested-exclusive-implementation.md) - Open when checking pyvisa.constants.VI_SUCCESS_NESTED_EXCLUSIVE.
 - [pyvisa.constants.VI_SUCCESS_SYNC](vi-success-sync-implementation.md) - Open when checking pyvisa.constants.VI_SUCCESS_SYNC.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

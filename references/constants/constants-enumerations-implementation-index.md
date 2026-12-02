@@ -42,5 +42,3 @@ Open when locating pyvisa.constants implementation methods, values or declaratio
 - [pyvisa.constants.ResourceAttribute](session-attributes/resource-attribute-implementation-index.md) - Open when checking pyvisa.constants.ResourceAttribute.
 
 - [pyvisa.constants.VI_SUCCESS](status-codes/success-and-warnings/vi-success-implementation.md) - Open when checking pyvisa.constants.VI_SUCCESS.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

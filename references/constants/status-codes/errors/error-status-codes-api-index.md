@@ -82,5 +82,3 @@ Open when interpreting VISA failure codes and their documented conditions.
 - [pyvisa.constants.StatusCode.error_user_buffer](status-code-error-user-buffer.md) - Open when checking pyvisa.constants.StatusCode.error_user_buffer.
 - [pyvisa.constants.StatusCode.error_window_already_mapped](status-code-error-window-already-mapped.md) - Open when checking pyvisa.constants.StatusCode.error_window_already_mapped.
 - [pyvisa.constants.StatusCode.error_window_not_mapped](status-code-error-window-not-mapped.md) - Open when checking pyvisa.constants.StatusCode.error_window_not_mapped.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

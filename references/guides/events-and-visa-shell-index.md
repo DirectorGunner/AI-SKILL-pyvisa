@@ -12,5 +12,3 @@ Open when locating Events and visa shell methods, values or declarations.
 - [Summary](visa-shell-gui-scope.md) - Open when checking Summary.
 - [VISA shell complete resource-attribute output](visa-shell-resource-attribute-output.md) - Open when checking VISA shell complete resource-attribute output.
 - [VISA shell termchar settings and close](visa-shell-termination-settings.md) - Open when checking VISA shell termchar settings and close.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -17,5 +17,3 @@ Open when locating VISA EVENT constants methods, values or declarations.
 - [pyvisa.constants.VI_EVENT_PXI_INTR](../../events/vi-event-pxi-intr-implementation.md) - Open when checking pyvisa.constants.VI_EVENT_PXI_INTR.
 - [pyvisa.constants.VI_EVENT_TCPIP_CONNECT](../../events/vi-event-tcpip-connect-implementation.md) - Open when checking pyvisa.constants.VI_EVENT_TCPIP_CONNECT.
 - [pyvisa.constants.VI_EVENT_USB_INTR](../../events/vi-event-usb-intr-implementation.md) - Open when checking pyvisa.constants.VI_EVENT_USB_INTR.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

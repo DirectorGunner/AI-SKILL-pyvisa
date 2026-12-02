@@ -9,8 +9,8 @@ Open when locating pyvisa.resources.resource implementation methods, values or d
 - [pyvisa.resources.resource.Resource](resource-implementation.md) - Open when checking pyvisa.resources.resource.Resource.
 - [pyvisa.resources.resource.Resource.register](resource-register-implementation.md) - Open when checking pyvisa.resources.resource.Resource.register.
 - [pyvisa.resources.resource.Resource.__init__](resource-init-implementation.md) - Open when checking pyvisa.resources.resource.Resource.__init__.
-- [pyvisa.resources.resource.Resource.session](resource-session-getter-implementation.md) - Open when checking pyvisa.resources.resource.Resource.session.
-- [pyvisa.resources.resource.Resource.session](resource-session-setter-implementation.md) - Open when checking pyvisa.resources.resource.Resource.session.
+- [pyvisa.resources.resource.Resource.session getter](resource-session-getter-implementation.md) - Open when checking how reading Resource.session returns the handle or raises InvalidSession once closed.
+- [pyvisa.resources.resource.Resource.session setter](resource-session-setter-implementation.md) - Open when checking how assigning Resource.session stores the handle.
 - [pyvisa.resources.resource.Resource.__del__](resource-del-implementation.md) - Open when checking pyvisa.resources.resource.Resource.__del__.
 - [pyvisa.resources.resource.Resource.__str__](resource-str-implementation.md) - Open when checking pyvisa.resources.resource.Resource.__str__.
 - [pyvisa.resources.resource.Resource.__repr__](resource-repr-implementation.md) - Open when checking pyvisa.resources.resource.Resource.__repr__.
@@ -37,7 +37,3 @@ Open when locating pyvisa.resources.resource implementation methods, values or d
 - [pyvisa.resources.resource.Resource.lock_excl](resource-lock-excl-implementation.md) - Open when checking pyvisa.resources.resource.Resource.lock_excl.
 - [pyvisa.resources.resource.Resource.unlock](resource-unlock-implementation.md) - Open when checking pyvisa.resources.resource.Resource.unlock.
 - [pyvisa.resources.resource.Resource.lock_context](resource-lock-context-implementation.md) - Open when checking pyvisa.resources.resource.Resource.lock_context.
-
-
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

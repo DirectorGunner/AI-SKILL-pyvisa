@@ -14,5 +14,3 @@ Open when locating Addresses data and backends methods, values or declarations.
 - [Configuring the backend](choosing-a-visa-backend.md) - Open when checking Configuring the backend.
 - [Configuring the IVI backend](ivi-library-path-configuration.md) - Open when checking Configuring the IVI backend.
 - [A more complex example](keithley-voltage-measurement-example.md) - Open when checking A more complex example.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

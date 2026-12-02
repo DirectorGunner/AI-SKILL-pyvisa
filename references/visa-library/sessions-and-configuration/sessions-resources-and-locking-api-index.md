@@ -11,5 +11,3 @@ Open when checking VISA session, resource discovery and locking method contracts
 - [pyvisa.highlevel.VisaLibraryBase.parse_resource_extended](visa-library-base-parse-resource-extended.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.parse_resource_extended.
 - [pyvisa.highlevel.VisaLibraryBase.resource_manager](visa-library-base-resource-manager.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.resource_manager.
 - [pyvisa.highlevel.VisaLibraryBase.unlock](visa-library-base-unlock.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.unlock.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

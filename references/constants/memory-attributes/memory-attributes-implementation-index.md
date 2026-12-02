@@ -12,5 +12,3 @@ Open when locating Memory attributes methods, values or declarations.
 - [pyvisa.constants.ResourceAttribute.memory_space](resource-attribute-memory-space-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.memory_space.
 - [pyvisa.constants.ResourceAttribute.memory_size](resource-attribute-memory-size-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.memory_size.
 - [pyvisa.constants.ResourceAttribute.memory_base](resource-attribute-memory-base-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.memory_base.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

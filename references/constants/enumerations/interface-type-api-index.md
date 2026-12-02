@@ -17,5 +17,3 @@ Open when locating pyvisa.constants.InterfaceType methods, values or declaration
 - [pyvisa.constants.InterfaceType.usb](interface-type-usb.md) - Open when checking pyvisa.constants.InterfaceType.usb.
 - [pyvisa.constants.InterfaceType.vicp](interface-type-vicp.md) - Open when checking pyvisa.constants.InterfaceType.vicp.
 - [pyvisa.constants.InterfaceType.vxi](interface-type-vxi.md) - Open when checking pyvisa.constants.InterfaceType.vxi.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

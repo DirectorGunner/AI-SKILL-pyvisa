@@ -64,5 +64,3 @@ Open when locating pyvisa.resources.MessageBasedResource methods, values or decl
 - [pyvisa.resources.MessageBasedResource.write_binary_values](message-based-resource-write-binary-values.md) - Open when checking pyvisa.resources.MessageBasedResource.write_binary_values.
 - [pyvisa.resources.MessageBasedResource.write_raw](message-based-resource-write-raw.md) - Open when checking pyvisa.resources.MessageBasedResource.write_raw.
 - [pyvisa.resources.MessageBasedResource.write_termination](message-based-resource-write-termination.md) - Open when checking pyvisa.resources.MessageBasedResource.write_termination.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

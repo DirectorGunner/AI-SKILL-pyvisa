@@ -28,5 +28,3 @@ Open when locating VISA PXI constants methods, values or declarations.
 - [pyvisa.constants.VI_PXI_ADDR_MEM](vi-pxi-addr-mem-implementation.md) - Open when checking pyvisa.constants.VI_PXI_ADDR_MEM.
 - [pyvisa.constants.VI_PXI_ADDR_IO](vi-pxi-addr-io-implementation.md) - Open when checking pyvisa.constants.VI_PXI_ADDR_IO.
 - [pyvisa.constants.VI_PXI_ADDR_CFG](vi-pxi-addr-cfg-implementation.md) - Open when checking pyvisa.constants.VI_PXI_ADDR_CFG.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

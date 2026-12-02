@@ -8,5 +8,3 @@ Open when locating PyVISA references methods, values or declarations.
 - [VisaLibraryBase low-level API](visa-library/visa-library-base-low-level-api-index.md) - Open when checking VisaLibraryBase low-level API.
 - [Resource class APIs](resources/resource-class-apis-api-index.md) - Open when checking Resource class APIs.
 - [Implementation excerpts](implementation-modules.json) - Open when checking Implementation excerpts.
-
-[Reference Language Selection](languages.md) - Open when you need a language version of this skill's references other than English.

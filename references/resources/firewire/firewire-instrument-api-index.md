@@ -41,5 +41,3 @@ Open when locating pyvisa.resources.FirewireInstrument methods, values or declar
 - [pyvisa.resources.FirewireInstrument.wait_on_event](firewire-instrument-wait-on-event.md) - Open when checking pyvisa.resources.FirewireInstrument.wait_on_event.
 - [pyvisa.resources.FirewireInstrument.wrap_handler](firewire-instrument-wrap-handler.md) - Open when checking pyvisa.resources.FirewireInstrument.wrap_handler.
 - [pyvisa.resources.FirewireInstrument.write_memory](firewire-instrument-write-memory.md) - Open when checking pyvisa.resources.FirewireInstrument.write_memory.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

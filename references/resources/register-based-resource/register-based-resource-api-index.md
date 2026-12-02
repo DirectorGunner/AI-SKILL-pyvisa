@@ -41,5 +41,3 @@ Open when locating pyvisa.resources.RegisterBasedResource methods, values or dec
 - [pyvisa.resources.RegisterBasedResource.wait_on_event](register-based-resource-wait-on-event.md) - Open when checking pyvisa.resources.RegisterBasedResource.wait_on_event.
 - [pyvisa.resources.RegisterBasedResource.wrap_handler](register-based-resource-wrap-handler.md) - Open when checking pyvisa.resources.RegisterBasedResource.wrap_handler.
 - [pyvisa.resources.RegisterBasedResource.write_memory](register-based-resource-write-memory.md) - Open when checking pyvisa.resources.RegisterBasedResource.write_memory.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -18,5 +18,3 @@ Open when locating Installation and resource configuration methods, values or de
 - [Getting the instrument configuration right](configuring-instrument-communication.md) - Open when checking Getting the instrument configuration right.
 - [Making sure the instrument understand the command](debugging-instrument-command-responses.md) - Open when checking Making sure the instrument understand the command.
 - [Using third-party softwares](vendor-communication-diagnostic-tools.md) - Open when checking Using third-party softwares.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

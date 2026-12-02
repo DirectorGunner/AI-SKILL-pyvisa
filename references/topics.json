@@ -36,16 +36,6 @@
       "file": "references/implementation-modules.json",
       "summary": "Open when inspecting bundled PyVISA implementation records for constants, library wrappers or transport-specific resources.",
       "keywords": []
-    },
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": [
-        "reference language",
-        "translated references",
-        "language selection"
-      ]
     }
   ]
 }

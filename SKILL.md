@@ -17,10 +17,6 @@ metadata:
 
 Open the [reference index](references/INDEX.md) or [topic catalog](references/topics.json) when browsing the bundled subjects.
 
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
-
 # Context For Open Source
 
 Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://pyvisa.readthedocs.io/en/latest/) when dealing with defects or issues that may come up from interpreting this skill's references.

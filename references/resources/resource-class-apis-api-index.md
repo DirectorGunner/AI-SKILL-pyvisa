@@ -22,5 +22,3 @@ Open when locating Resource class APIs methods, values or declarations.
 - [Resource classes](../guides/resource-class-selection.md) - Open when checking Resource classes.
 - [Generic classes](../guides/generic-resource-classes.md) - Open when checking Generic classes.
 - [Specific Classes](../guides/transport-resource-classes.md) - Open when checking Specific Classes.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

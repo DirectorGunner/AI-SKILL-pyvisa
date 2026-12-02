@@ -22,5 +22,3 @@ Open when locating TCPIP attributes methods, values or declarations.
 - [pyvisa.constants.ResourceAttribute.tcpip_hislip_version](resource-attribute-tcpip-hislip-version-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.tcpip_hislip_version.
 - [pyvisa.constants.ResourceAttribute.tcpip_hislip_overlap_enable](resource-attribute-tcpip-hislip-overlap-enable-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.tcpip_hislip_overlap_enable.
 - [pyvisa.constants.ResourceAttribute.tcpip_hislip_max_message_kb](resource-attribute-tcpip-hislip-max-message-kb-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.tcpip_hislip_max_message_kb.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

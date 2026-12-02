@@ -59,5 +59,3 @@ Open when locating pyvisa.constants methods, values or declarations.
 - [VISA NORMAL constants](visa-values/session-and-interface/visa-normal-constants-implementation-index.md) - Open when checking VISA NORMAL constants.
 - [VISA HS488 constants](visa-values/session-and-interface/visa-hs488-constants-implementation-index.md) - Open when checking VISA HS488 constants.
 - [VISA ASRL488 constants](visa-values/serial/visa-asrl488-constants-implementation-index.md) - Open when checking VISA ASRL488 constants.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

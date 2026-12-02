@@ -71,5 +71,3 @@ Open when locating pyvisa.resources.GPIBInstrument methods, values or declaratio
 - [pyvisa.resources.GPIBInstrument.write_binary_values](gpib-instrument-write-binary-values.md) - Open when checking pyvisa.resources.GPIBInstrument.write_binary_values.
 - [pyvisa.resources.GPIBInstrument.write_raw](gpib-instrument-write-raw.md) - Open when checking pyvisa.resources.GPIBInstrument.write_raw.
 - [pyvisa.resources.GPIBInstrument.write_termination](gpib-instrument-write-termination.md) - Open when checking pyvisa.resources.GPIBInstrument.write_termination.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

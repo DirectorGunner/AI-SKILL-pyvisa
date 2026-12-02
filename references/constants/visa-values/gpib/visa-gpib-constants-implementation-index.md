@@ -18,5 +18,3 @@ Open when locating VISA GPIB constants methods, values or declarations.
 - [pyvisa.constants.VI_GPIB_UNADDRESSED](vi-gpib-unaddressed-implementation.md) - Open when checking pyvisa.constants.VI_GPIB_UNADDRESSED.
 - [pyvisa.constants.VI_GPIB_TALKER](vi-gpib-talker-implementation.md) - Open when checking pyvisa.constants.VI_GPIB_TALKER.
 - [pyvisa.constants.VI_GPIB_LISTENER](vi-gpib-listener-implementation.md) - Open when checking pyvisa.constants.VI_GPIB_LISTENER.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

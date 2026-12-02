@@ -39,5 +39,3 @@ Open when inspecting PyVISA memory and register transfer implementation excerpts
 - [pyvisa.highlevel.VisaLibraryBase.poke_64](visa-library-base-poke-64-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.poke_64.
 - [pyvisa.highlevel.VisaLibraryBase.unmap_address](visa-library-base-unmap-address-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.unmap_address.
 - [pyvisa.highlevel.VisaLibraryBase.unmap_trigger](../events-and-bus-control/visa-library-base-unmap-trigger-implementation.md) - Open when checking pyvisa.highlevel.VisaLibraryBase.unmap_trigger.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

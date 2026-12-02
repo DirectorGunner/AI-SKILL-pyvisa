@@ -38,5 +38,3 @@ Open when locating USB attributes methods, values or declarations.
 - [pyvisa.constants.VI_ATTR_USB_CTRL_PIPE](vi-attr-usb-ctrl-pipe-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_USB_CTRL_PIPE.
 - [pyvisa.constants.VI_ATTR_USB_RECV_INTR_SIZE](vi-attr-usb-recv-intr-size-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_USB_RECV_INTR_SIZE.
 - [pyvisa.constants.VI_ATTR_USB_RECV_INTR_DATA](vi-attr-usb-recv-intr-data-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_USB_RECV_INTR_DATA.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

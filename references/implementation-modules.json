@@ -72,16 +72,6 @@
       "file": "references/resources/serial/serial-implementation-index.md",
       "summary": "Open when inspecting the pyvisa.resources.serial implementation declarations, dependencies and source limitations.",
       "keywords": []
-    },
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": [
-        "reference language",
-        "translated references",
-        "language selection"
-      ]
     }
   ]
 }

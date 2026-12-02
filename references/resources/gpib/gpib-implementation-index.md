@@ -16,5 +16,3 @@ Open when locating pyvisa.resources.gpib implementation methods, values or decla
 - [pyvisa.resources.gpib.GPIBInterface.control_atn](../gpib-interface/gpib-interface-control-atn-implementation.md) - Open when checking pyvisa.resources.gpib.GPIBInterface.control_atn.
 - [pyvisa.resources.gpib.GPIBInterface.pass_control](../gpib-interface/gpib-interface-pass-control-implementation.md) - Open when checking pyvisa.resources.gpib.GPIBInterface.pass_control.
 - [pyvisa.resources.gpib.GPIBInterface.send_ifc](../gpib-interface/gpib-interface-send-ifc-implementation.md) - Open when checking pyvisa.resources.gpib.GPIBInterface.send_ifc.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

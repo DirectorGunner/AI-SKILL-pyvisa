@@ -48,5 +48,3 @@ Open when locating Serial attributes methods, values or declarations.
 - [pyvisa.constants.ResourceAttribute.asrl_wire_mode](resource-attribute-asrl-wire-mode-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.asrl_wire_mode.
 - [pyvisa.constants.ResourceAttribute.asrl_dcd_state](resource-attribute-asrl-dcd-state-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.asrl_dcd_state.
 - [pyvisa.constants.ResourceAttribute.asrl_ri_state](resource-attribute-asrl-ri-state-implementation.md) - Open when checking pyvisa.constants.ResourceAttribute.asrl_ri_state.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -37,5 +37,3 @@ Open when locating pyvisa.resources.VXIBackplane methods, values or declarations
 - [pyvisa.resources.VXIBackplane.visalib](vxi-backplane-visalib.md) - Open when checking pyvisa.resources.VXIBackplane.visalib.
 - [pyvisa.resources.VXIBackplane.wait_on_event](vxi-backplane-wait-on-event.md) - Open when checking pyvisa.resources.VXIBackplane.wait_on_event.
 - [pyvisa.resources.VXIBackplane.wrap_handler](vxi-backplane-wrap-handler.md) - Open when checking pyvisa.resources.VXIBackplane.wrap_handler.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

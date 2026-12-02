@@ -65,5 +65,3 @@ Open when locating pyvisa.resources.TCPIPInstrument methods, values or declarati
 - [pyvisa.resources.TCPIPInstrument.write_binary_values](tcpip-instrument-write-binary-values.md) - Open when checking pyvisa.resources.TCPIPInstrument.write_binary_values.
 - [pyvisa.resources.TCPIPInstrument.write_raw](tcpip-instrument-write-raw.md) - Open when checking pyvisa.resources.TCPIPInstrument.write_raw.
 - [pyvisa.resources.TCPIPInstrument.write_termination](tcpip-instrument-write-termination.md) - Open when checking pyvisa.resources.TCPIPInstrument.write_termination.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

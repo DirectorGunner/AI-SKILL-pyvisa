@@ -23,5 +23,3 @@ Open when interpreting successful or warning VISA return values.
 - [pyvisa.constants.StatusCode.warning_null_object](status-code-warning-null-object.md) - Open when checking pyvisa.constants.StatusCode.warning_null_object.
 - [pyvisa.constants.StatusCode.warning_queue_overflow](status-code-warning-queue-overflow.md) - Open when checking pyvisa.constants.StatusCode.warning_queue_overflow.
 - [pyvisa.constants.StatusCode.warning_unknown_status](status-code-warning-unknown-status.md) - Open when checking pyvisa.constants.StatusCode.warning_unknown_status.
-
-[Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

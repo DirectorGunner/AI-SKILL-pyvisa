@@ -11,5 +11,3 @@ Open when locating Backend development methods, values or declarations.
 - [Backend skeleton, required API and per-session status handling](backend-implementation-contract.md) - Open when checking Backend skeleton, required API and per-session status handling.
 - [Advanced topics](advanced-topics-overview.md) - Open when checking Advanced topics.
 - [Complete backend level-2 implementation signature list](backend-method-signatures.md) - Open when checking Complete backend level-2 implementation signature list.
-
-[Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

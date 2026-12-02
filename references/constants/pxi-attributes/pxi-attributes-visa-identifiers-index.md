@@ -64,5 +64,3 @@ Open when locating PXI attributes VISA numeric identifiers methods, values or de
 - [pyvisa.constants.VI_ATTR_PXI_MEM_SIZE_BAR3](vi-attr-pxi-mem-size-bar3-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_PXI_MEM_SIZE_BAR3.
 - [pyvisa.constants.VI_ATTR_PXI_MEM_SIZE_BAR4](vi-attr-pxi-mem-size-bar4-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_PXI_MEM_SIZE_BAR4.
 - [pyvisa.constants.VI_ATTR_PXI_MEM_SIZE_BAR5](vi-attr-pxi-mem-size-bar5-implementation.md) - Open when checking pyvisa.constants.VI_ATTR_PXI_MEM_SIZE_BAR5.
-
-[Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.
